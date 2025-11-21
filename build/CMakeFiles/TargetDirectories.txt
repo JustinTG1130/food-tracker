@@ -1,0 +1,3 @@
+/home/juice/Dev/cpp-workspace/food-tracker/build/CMakeFiles/food-tracker.dir
+/home/juice/Dev/cpp-workspace/food-tracker/build/CMakeFiles/edit_cache.dir
+/home/juice/Dev/cpp-workspace/food-tracker/build/CMakeFiles/rebuild_cache.dir
