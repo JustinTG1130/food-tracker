@@ -153,30 +153,6 @@ src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/food-tracker.dir/build.make CMakeFiles/food-tracker.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
-src/sys/sys.o: src/sys/sys.cpp.o
-.PHONY : src/sys/sys.o
-
-# target to build an object file
-src/sys/sys.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/food-tracker.dir/build.make CMakeFiles/food-tracker.dir/src/sys/sys.cpp.o
-.PHONY : src/sys/sys.cpp.o
-
-src/sys/sys.i: src/sys/sys.cpp.i
-.PHONY : src/sys/sys.i
-
-# target to preprocess a source file
-src/sys/sys.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/food-tracker.dir/build.make CMakeFiles/food-tracker.dir/src/sys/sys.cpp.i
-.PHONY : src/sys/sys.cpp.i
-
-src/sys/sys.s: src/sys/sys.cpp.s
-.PHONY : src/sys/sys.s
-
-# target to generate assembly for a file
-src/sys/sys.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/food-tracker.dir/build.make CMakeFiles/food-tracker.dir/src/sys/sys.cpp.s
-.PHONY : src/sys/sys.cpp.s
-
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -189,9 +165,6 @@ help:
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
-	@echo "... src/sys/sys.o"
-	@echo "... src/sys/sys.i"
-	@echo "... src/sys/sys.s"
 .PHONY : help
 
 
