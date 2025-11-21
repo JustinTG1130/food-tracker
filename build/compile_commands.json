@@ -1,8 +1,14 @@
 [
 {
   "directory": "/home/juice/Dev/cpp-workspace/food-tracker/build",
-  "command": "/usr/bin/clang++   -g -std=gnu++20 -o CMakeFiles/food-tracker.dir/src/main.cpp.o -c /home/juice/Dev/cpp-workspace/food-tracker/src/main.cpp",
+  "command": "/usr/bin/clang++  -I/home/juice/Dev/cpp-workspace/food-tracker/src -g -std=gnu++20 -o CMakeFiles/foodtracker.dir/src/food/food.cpp.o -c /home/juice/Dev/cpp-workspace/food-tracker/src/food/food.cpp",
+  "file": "/home/juice/Dev/cpp-workspace/food-tracker/src/food/food.cpp",
+  "output": "CMakeFiles/foodtracker.dir/src/food/food.cpp.o"
+},
+{
+  "directory": "/home/juice/Dev/cpp-workspace/food-tracker/build",
+  "command": "/usr/bin/clang++  -I/home/juice/Dev/cpp-workspace/food-tracker/src -g -std=gnu++20 -o CMakeFiles/foodtracker.dir/src/main.cpp.o -c /home/juice/Dev/cpp-workspace/food-tracker/src/main.cpp",
   "file": "/home/juice/Dev/cpp-workspace/food-tracker/src/main.cpp",
-  "output": "CMakeFiles/food-tracker.dir/src/main.cpp.o"
+  "output": "CMakeFiles/foodtracker.dir/src/main.cpp.o"
 }
 ]

@@ -149,7 +149,7 @@ CMAKE_PROJECT_DESCRIPTION:STATIC=
 CMAKE_PROJECT_HOMEPAGE_URL:STATIC=
 
 //Value Computed by CMake
-CMAKE_PROJECT_NAME:STATIC=food-tracker
+CMAKE_PROJECT_NAME:STATIC=foodtracker
 
 //Path to a program.
 CMAKE_RANLIB:FILEPATH=/usr/bin/ranlib
@@ -224,6 +224,24 @@ food-tracker_IS_TOP_LEVEL:STATIC=ON
 
 //Value Computed by CMake
 food-tracker_SOURCE_DIR:STATIC=/home/juice/Dev/cpp-workspace/food-tracker
+
+//Value Computed by CMake
+food_tracker_BINARY_DIR:STATIC=/home/juice/Dev/cpp-workspace/food-tracker/build
+
+//Value Computed by CMake
+food_tracker_IS_TOP_LEVEL:STATIC=ON
+
+//Value Computed by CMake
+food_tracker_SOURCE_DIR:STATIC=/home/juice/Dev/cpp-workspace/food-tracker
+
+//Value Computed by CMake
+foodtracker_BINARY_DIR:STATIC=/home/juice/Dev/cpp-workspace/food-tracker/build
+
+//Value Computed by CMake
+foodtracker_IS_TOP_LEVEL:STATIC=ON
+
+//Value Computed by CMake
+foodtracker_SOURCE_DIR:STATIC=/home/juice/Dev/cpp-workspace/food-tracker
 
 
 ########################

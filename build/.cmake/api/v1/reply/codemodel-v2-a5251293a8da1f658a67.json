@@ -27,7 +27,7 @@
 					[
 						0
 					],
-					"name" : "food-tracker",
+					"name" : "foodtracker",
 					"targetIndexes" : 
 					[
 						0
@@ -38,9 +38,9 @@
 			[
 				{
 					"directoryIndex" : 0,
-					"id" : "food-tracker::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-food-tracker-Debug-f7a60fa3a906283aeb7d.json",
-					"name" : "food-tracker",
+					"id" : "foodtracker::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-foodtracker-Debug-6161115217203dc1751a.json",
+					"name" : "foodtracker",
 					"projectIndex" : 0
 				}
 			]

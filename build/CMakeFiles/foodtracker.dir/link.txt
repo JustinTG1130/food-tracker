@@ -1,0 +1,1 @@
+/usr/bin/clang++ -g -Xlinker --dependency-file=CMakeFiles/foodtracker.dir/link.d CMakeFiles/foodtracker.dir/src/food/food.cpp.o CMakeFiles/foodtracker.dir/src/main.cpp.o -o foodtracker

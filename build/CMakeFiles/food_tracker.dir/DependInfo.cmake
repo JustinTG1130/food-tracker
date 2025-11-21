@@ -8,8 +8,9 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/juice/Dev/cpp-workspace/food-tracker/src/main.cpp" "CMakeFiles/food-tracker.dir/src/main.cpp.o" "gcc" "CMakeFiles/food-tracker.dir/src/main.cpp.o.d"
-  "" "food-tracker" "gcc" "CMakeFiles/food-tracker.dir/link.d"
+  "/home/juice/Dev/cpp-workspace/food-tracker/src/food/food.cpp" "CMakeFiles/food_tracker.dir/src/food/food.cpp.o" "gcc" "CMakeFiles/food_tracker.dir/src/food/food.cpp.o.d"
+  "/home/juice/Dev/cpp-workspace/food-tracker/src/main.cpp" "CMakeFiles/food_tracker.dir/src/main.cpp.o" "gcc" "CMakeFiles/food_tracker.dir/src/main.cpp.o.d"
+  "" "food_tracker" "gcc" "CMakeFiles/food_tracker.dir/link.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

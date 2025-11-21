@@ -5,14 +5,17 @@ using namespace std;
 class Food
 {
 public:
-    time_t expirationDate;
-    string expirationString;
-
+    Food(string foodName, string foodStoragePlace, int monthNum, int dayNum, int yearNum);
     Food();
-    Food(string name, string storagePlace, int month, int day, int year);
 
+    string getName();
+    string getStoragePlace();
+    string getExpStr();
+    time_t getExpDate();
 
 protected:
+    time_t expirationDate;
+    string expirationString;
     string name;
     string storagePlace;
     int month;

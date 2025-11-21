@@ -891,7 +891,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "food-tracker"
+			"value" : "foodtracker"
 		},
 		{
 			"name" : "CMAKE_RANLIB",
@@ -1251,6 +1251,78 @@
 		},
 		{
 			"name" : "food-tracker_SOURCE_DIR",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Value Computed by CMake"
+				}
+			],
+			"type" : "STATIC",
+			"value" : "/home/juice/Dev/cpp-workspace/food-tracker"
+		},
+		{
+			"name" : "food_tracker_BINARY_DIR",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Value Computed by CMake"
+				}
+			],
+			"type" : "STATIC",
+			"value" : "/home/juice/Dev/cpp-workspace/food-tracker/build"
+		},
+		{
+			"name" : "food_tracker_IS_TOP_LEVEL",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Value Computed by CMake"
+				}
+			],
+			"type" : "STATIC",
+			"value" : "ON"
+		},
+		{
+			"name" : "food_tracker_SOURCE_DIR",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Value Computed by CMake"
+				}
+			],
+			"type" : "STATIC",
+			"value" : "/home/juice/Dev/cpp-workspace/food-tracker"
+		},
+		{
+			"name" : "foodtracker_BINARY_DIR",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Value Computed by CMake"
+				}
+			],
+			"type" : "STATIC",
+			"value" : "/home/juice/Dev/cpp-workspace/food-tracker/build"
+		},
+		{
+			"name" : "foodtracker_IS_TOP_LEVEL",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Value Computed by CMake"
+				}
+			],
+			"type" : "STATIC",
+			"value" : "ON"
+		},
+		{
+			"name" : "foodtracker_SOURCE_DIR",
 			"properties" : 
 			[
 				{

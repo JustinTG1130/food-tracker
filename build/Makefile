@@ -117,24 +117,48 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named food-tracker
+# Target rules for targets named foodtracker
 
 # Build rule for target.
-food-tracker: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 food-tracker
-.PHONY : food-tracker
+foodtracker: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 foodtracker
+.PHONY : foodtracker
 
 # fast build rule for target.
-food-tracker/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/food-tracker.dir/build.make CMakeFiles/food-tracker.dir/build
-.PHONY : food-tracker/fast
+foodtracker/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/foodtracker.dir/build.make CMakeFiles/foodtracker.dir/build
+.PHONY : foodtracker/fast
+
+src/food/food.o: src/food/food.cpp.o
+.PHONY : src/food/food.o
+
+# target to build an object file
+src/food/food.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/foodtracker.dir/build.make CMakeFiles/foodtracker.dir/src/food/food.cpp.o
+.PHONY : src/food/food.cpp.o
+
+src/food/food.i: src/food/food.cpp.i
+.PHONY : src/food/food.i
+
+# target to preprocess a source file
+src/food/food.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/foodtracker.dir/build.make CMakeFiles/foodtracker.dir/src/food/food.cpp.i
+.PHONY : src/food/food.cpp.i
+
+src/food/food.s: src/food/food.cpp.s
+.PHONY : src/food/food.s
+
+# target to generate assembly for a file
+src/food/food.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/foodtracker.dir/build.make CMakeFiles/foodtracker.dir/src/food/food.cpp.s
+.PHONY : src/food/food.cpp.s
 
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
 
 # target to build an object file
 src/main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/food-tracker.dir/build.make CMakeFiles/food-tracker.dir/src/main.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/foodtracker.dir/build.make CMakeFiles/foodtracker.dir/src/main.cpp.o
 .PHONY : src/main.cpp.o
 
 src/main.i: src/main.cpp.i
@@ -142,7 +166,7 @@ src/main.i: src/main.cpp.i
 
 # target to preprocess a source file
 src/main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/food-tracker.dir/build.make CMakeFiles/food-tracker.dir/src/main.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/foodtracker.dir/build.make CMakeFiles/foodtracker.dir/src/main.cpp.i
 .PHONY : src/main.cpp.i
 
 src/main.s: src/main.cpp.s
@@ -150,7 +174,7 @@ src/main.s: src/main.cpp.s
 
 # target to generate assembly for a file
 src/main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/food-tracker.dir/build.make CMakeFiles/food-tracker.dir/src/main.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/foodtracker.dir/build.make CMakeFiles/foodtracker.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
 # Help Target
@@ -161,7 +185,10 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
-	@echo "... food-tracker"
+	@echo "... foodtracker"
+	@echo "... src/food/food.o"
+	@echo "... src/food/food.i"
+	@echo "... src/food/food.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"

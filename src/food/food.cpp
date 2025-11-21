@@ -1,14 +1,20 @@
 #include "includes/food.h"
 
-Food::Food(string name, string storagePlace, int month, int day, int year)
+Food::Food(string foodName, string foodStoragePlace, int monthNum, int dayNum, int yearNum)
 {
+    name = foodName;
+    storagePlace = foodStoragePlace;
+    month = monthNum;
+    day = dayNum;
+    year = yearNum;
+
     tm exp = {};
     exp.tm_mon = month - 1;
     exp.tm_mday = day;
-    exp.tm_year = year;
+    exp.tm_year = year - 1900;
     expirationDate = mktime(&exp);
-    expirationString = strftime(buffer, sizeof(buffer), "%m-%d-%Y", &exp);
-
+    strftime(buffer, sizeof(buffer), "%m-%d-%Y", &exp);
+    expirationString = buffer;
 }
 
 Food::Food()
@@ -18,4 +24,24 @@ Food::Food()
     month = 12;
     day = 31;
     year = 2000;
+}
+
+string Food::getName()
+{
+    return name;
+}
+
+string Food::getStoragePlace()
+{
+    return storagePlace;
+}
+
+string Food::getExpStr()
+{
+    return expirationString;
+}
+
+time_t Food::getExpDate()
+{
+    return expirationDate;
 }

@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/clang++
 CXX_DEFINES = 
 
-CXX_INCLUDES = 
+CXX_INCLUDES = -I/home/juice/Dev/cpp-workspace/food-tracker/src
 
 CXX_FLAGS = -g -std=gnu++20
 

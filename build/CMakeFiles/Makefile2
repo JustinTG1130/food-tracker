@@ -63,11 +63,11 @@ CMAKE_BINARY_DIR = /home/juice/Dev/cpp-workspace/food-tracker/build
 # Directory level rules for the build root directory
 
 # The main recursive "all" target.
-all: CMakeFiles/food-tracker.dir/all
+all: CMakeFiles/foodtracker.dir/all
 .PHONY : all
 
 # The main recursive "codegen" target.
-codegen: CMakeFiles/food-tracker.dir/codegen
+codegen: CMakeFiles/foodtracker.dir/codegen
 .PHONY : codegen
 
 # The main recursive "preinstall" target.
@@ -75,40 +75,40 @@ preinstall:
 .PHONY : preinstall
 
 # The main recursive "clean" target.
-clean: CMakeFiles/food-tracker.dir/clean
+clean: CMakeFiles/foodtracker.dir/clean
 .PHONY : clean
 
 #=============================================================================
-# Target rules for target CMakeFiles/food-tracker.dir
+# Target rules for target CMakeFiles/foodtracker.dir
 
 # All Build rule for target.
-CMakeFiles/food-tracker.dir/all:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/food-tracker.dir/build.make CMakeFiles/food-tracker.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/food-tracker.dir/build.make CMakeFiles/food-tracker.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/juice/Dev/cpp-workspace/food-tracker/build/CMakeFiles --progress-num=1,2 "Built target food-tracker"
-.PHONY : CMakeFiles/food-tracker.dir/all
+CMakeFiles/foodtracker.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/foodtracker.dir/build.make CMakeFiles/foodtracker.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/foodtracker.dir/build.make CMakeFiles/foodtracker.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/juice/Dev/cpp-workspace/food-tracker/build/CMakeFiles --progress-num=1,2,3 "Built target foodtracker"
+.PHONY : CMakeFiles/foodtracker.dir/all
 
 # Build rule for subdir invocation for target.
-CMakeFiles/food-tracker.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/juice/Dev/cpp-workspace/food-tracker/build/CMakeFiles 2
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/food-tracker.dir/all
+CMakeFiles/foodtracker.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/juice/Dev/cpp-workspace/food-tracker/build/CMakeFiles 3
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/foodtracker.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/juice/Dev/cpp-workspace/food-tracker/build/CMakeFiles 0
-.PHONY : CMakeFiles/food-tracker.dir/rule
+.PHONY : CMakeFiles/foodtracker.dir/rule
 
 # Convenience name for target.
-food-tracker: CMakeFiles/food-tracker.dir/rule
-.PHONY : food-tracker
+foodtracker: CMakeFiles/foodtracker.dir/rule
+.PHONY : foodtracker
 
 # codegen rule for target.
-CMakeFiles/food-tracker.dir/codegen:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/food-tracker.dir/build.make CMakeFiles/food-tracker.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/juice/Dev/cpp-workspace/food-tracker/build/CMakeFiles --progress-num=1,2 "Finished codegen for target food-tracker"
-.PHONY : CMakeFiles/food-tracker.dir/codegen
+CMakeFiles/foodtracker.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/foodtracker.dir/build.make CMakeFiles/foodtracker.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/juice/Dev/cpp-workspace/food-tracker/build/CMakeFiles --progress-num=1,2,3 "Finished codegen for target foodtracker"
+.PHONY : CMakeFiles/foodtracker.dir/codegen
 
 # clean rule for target.
-CMakeFiles/food-tracker.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/food-tracker.dir/build.make CMakeFiles/food-tracker.dir/clean
-.PHONY : CMakeFiles/food-tracker.dir/clean
+CMakeFiles/foodtracker.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/foodtracker.dir/build.make CMakeFiles/foodtracker.dir/clean
+.PHONY : CMakeFiles/foodtracker.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.
