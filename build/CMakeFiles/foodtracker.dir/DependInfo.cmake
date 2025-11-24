@@ -10,6 +10,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/juice/Dev/cpp-workspace/food-tracker/src/food/food.cpp" "CMakeFiles/foodtracker.dir/src/food/food.cpp.o" "gcc" "CMakeFiles/foodtracker.dir/src/food/food.cpp.o.d"
   "/home/juice/Dev/cpp-workspace/food-tracker/src/main.cpp" "CMakeFiles/foodtracker.dir/src/main.cpp.o" "gcc" "CMakeFiles/foodtracker.dir/src/main.cpp.o.d"
+  "/home/juice/Dev/cpp-workspace/food-tracker/src/system/system.cpp" "CMakeFiles/foodtracker.dir/src/system/system.cpp.o" "gcc" "CMakeFiles/foodtracker.dir/src/system/system.cpp.o.d"
   "" "foodtracker" "gcc" "CMakeFiles/foodtracker.dir/link.d"
   )
 

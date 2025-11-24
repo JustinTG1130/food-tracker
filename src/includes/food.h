@@ -8,6 +8,7 @@ public:
     Food(string foodName, string foodStoragePlace, int monthNum, int dayNum, int yearNum);
     Food();
 
+    bool isExpired;
     string getName();
     string getStoragePlace();
     string getExpStr();

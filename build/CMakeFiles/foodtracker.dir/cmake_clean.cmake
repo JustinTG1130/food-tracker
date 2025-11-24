@@ -4,6 +4,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/foodtracker.dir/src/food/food.cpp.o.d"
   "CMakeFiles/foodtracker.dir/src/main.cpp.o"
   "CMakeFiles/foodtracker.dir/src/main.cpp.o.d"
+  "CMakeFiles/foodtracker.dir/src/system/system.cpp.o"
+  "CMakeFiles/foodtracker.dir/src/system/system.cpp.o.d"
   "foodtracker"
   "foodtracker.pdb"
 )

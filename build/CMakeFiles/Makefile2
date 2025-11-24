@@ -85,12 +85,12 @@ clean: CMakeFiles/foodtracker.dir/clean
 CMakeFiles/foodtracker.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/foodtracker.dir/build.make CMakeFiles/foodtracker.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/foodtracker.dir/build.make CMakeFiles/foodtracker.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/juice/Dev/cpp-workspace/food-tracker/build/CMakeFiles --progress-num=1,2,3 "Built target foodtracker"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/juice/Dev/cpp-workspace/food-tracker/build/CMakeFiles --progress-num=1,2,3,4 "Built target foodtracker"
 .PHONY : CMakeFiles/foodtracker.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/foodtracker.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/juice/Dev/cpp-workspace/food-tracker/build/CMakeFiles 3
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/juice/Dev/cpp-workspace/food-tracker/build/CMakeFiles 4
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/foodtracker.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/juice/Dev/cpp-workspace/food-tracker/build/CMakeFiles 0
 .PHONY : CMakeFiles/foodtracker.dir/rule
@@ -102,7 +102,7 @@ foodtracker: CMakeFiles/foodtracker.dir/rule
 # codegen rule for target.
 CMakeFiles/foodtracker.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/foodtracker.dir/build.make CMakeFiles/foodtracker.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/juice/Dev/cpp-workspace/food-tracker/build/CMakeFiles --progress-num=1,2,3 "Finished codegen for target foodtracker"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/juice/Dev/cpp-workspace/food-tracker/build/CMakeFiles --progress-num=1,2,3,4 "Finished codegen for target foodtracker"
 .PHONY : CMakeFiles/foodtracker.dir/codegen
 
 # clean rule for target.

@@ -4,6 +4,7 @@ foodtracker: \
   /usr/bin/../lib/gcc/x86_64-redhat-linux/15/crtbegin.o \
   CMakeFiles/foodtracker.dir/src/food/food.cpp.o \
   CMakeFiles/foodtracker.dir/src/main.cpp.o \
+  CMakeFiles/foodtracker.dir/src/system/system.cpp.o \
   /usr/bin/../lib/gcc/x86_64-redhat-linux/15/libstdc++.so \
   /usr/bin/../lib/gcc/x86_64-redhat-linux/15/../../../../lib64/libm.so \
   /usr/bin/../lib/gcc/x86_64-redhat-linux/15/../../../../lib64/libm.so \
@@ -41,6 +42,8 @@ foodtracker: \
 CMakeFiles/foodtracker.dir/src/food/food.cpp.o:
 
 CMakeFiles/foodtracker.dir/src/main.cpp.o:
+
+CMakeFiles/foodtracker.dir/src/system/system.cpp.o:
 
 /usr/bin/../lib/gcc/x86_64-redhat-linux/15/libstdc++.so:
 

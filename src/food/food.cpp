@@ -7,6 +7,7 @@ Food::Food(string foodName, string foodStoragePlace, int monthNum, int dayNum, i
     month = monthNum;
     day = dayNum;
     year = yearNum;
+    isExpired = false;
 
     tm exp = {};
     exp.tm_mon = month - 1;
@@ -15,6 +16,11 @@ Food::Food(string foodName, string foodStoragePlace, int monthNum, int dayNum, i
     expirationDate = mktime(&exp);
     strftime(buffer, sizeof(buffer), "%m-%d-%Y", &exp);
     expirationString = buffer;
+    
+    if (expirationDate < time(0))
+    {
+        isExpired = true;
+    }
 }
 
 Food::Food()
@@ -24,6 +30,7 @@ Food::Food()
     month = 12;
     day = 31;
     year = 2000;
+    isExpired = false;
 }
 
 string Food::getName()
